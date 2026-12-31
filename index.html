@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#eeeae4">
+<title>Uma carta para você</title>
+<style>
+  :root {
+    --paper:#fffaf8; --ink:#493740; --muted:#987b86; --line:#efd9e1;
+    --accent:#b45e7d; --deep:#88435f; --gold:#c9a15f; --blush:#f8e7ec;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; padding:42px 18px 64px; color:var(--ink);
+    background:
+      radial-gradient(circle at 8% 12%, rgba(255,213,226,.85), transparent 25%),
+      radial-gradient(circle at 92% 18%, rgba(246,224,190,.72), transparent 23%),
+      radial-gradient(circle at 85% 88%, rgba(237,205,218,.8), transparent 28%),
+      linear-gradient(135deg,#f5e9ed 0%,#fbf1eb 48%,#eee2e8 100%);
+    font-family:Georgia, "Times New Roman", serif; line-height:1.9;
+  }
+  main {
+    position:relative; overflow:hidden; isolation:isolate; width:min(820px,100%); margin:0 auto;
+    padding:clamp(30px,6.5vw,70px); border:1px solid rgba(190,135,156,.48);
+    outline:1px solid rgba(201,161,95,.48); outline-offset:7px;
+    background:linear-gradient(155deg,rgba(255,255,255,.99),rgba(255,249,248,.985) 55%,rgba(255,246,247,.99));
+    box-shadow:0 24px 70px rgba(105,61,81,.17),0 4px 14px rgba(105,61,81,.07);
+  }
+  main::before {
+    content:"✧  ♡  ✧  ✦  ✧"; position:absolute; top:17px; right:22px;
+    color:rgba(183,126,146,.72); letter-spacing:.34em; font-size:1rem; pointer-events:none;
+  }
+  main::after {
+    content:"✦  ·  ♡  ·  ✦"; position:absolute; bottom:14px; left:22px;
+    color:rgba(201,161,95,.72); letter-spacing:.35em; font-size:.95rem; pointer-events:none;
+  }
+  .topline {
+    width:112px; height:4px; border-radius:8px;
+    background:linear-gradient(90deg,#d58ca5,var(--gold),#d58ca5);
+    margin:0 0 29px; box-shadow:0 2px 8px rgba(180,94,125,.18);
+  }
+  h1 {
+    font-size:clamp(2.15rem,6.5vw,3.25rem); line-height:1.18; font-weight:normal;
+    color:var(--deep); margin:0 0 36px; letter-spacing:-.025em;
+    text-shadow:0 2px 0 #fff,0 5px 18px rgba(180,94,125,.12);
+  }
+  h1::after { content:"  ♡"; color:#c77d98; font-size:.72em; white-space:nowrap; }
+  h2 {
+    position:relative; font-family:Arial,sans-serif; font-size:.76rem; letter-spacing:.16em;
+    text-transform:uppercase; color:var(--deep); font-weight:700;
+    margin:52px 0 21px; padding:0 0 13px 17px;
+    border-bottom:1px solid #ead1da;
+  }
+  h2::before {
+    content:""; position:absolute; left:0; top:1px; bottom:13px; width:3px;
+    border-radius:4px; background:linear-gradient(var(--accent),var(--gold));
+  }
+  h2::after { content:"  ✧"; color:var(--gold); letter-spacing:0; }
+  p { margin:0 0 23px; font-size:clamp(1rem,2vw,1.085rem); }
+  .closing {
+    margin-top:34px; padding:25px 24px 22px; border:1px solid #efd9e1;
+    border-radius:15px; background:linear-gradient(135deg,rgba(255,239,244,.72),rgba(255,249,241,.82));
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.9);
+  }
+  .final-love {
+    display:block; position:relative; margin:27px 0 7px; padding:23px 12px 8px;
+    border-top:1px solid #e8cbd6; text-align:center; color:#a64468;
+    font-family:Arial,sans-serif; font-size:clamp(1.12rem,3.4vw,1.48rem);
+    font-weight:800; letter-spacing:.045em; text-shadow:0 1px 0 #fff;
+  }
+  .final-love::before { content:"✧  ♡  ✧"; display:block; margin:0 0 12px; color:var(--gold); font-size:.95rem; letter-spacing:.45em; }
+  @media (max-width:520px) {
+    body { padding:18px 11px 32px; }
+    main { padding:34px 22px; }
+    h2 { margin-top:42px; }
+    main::before { top:11px; right:12px; font-size:.76rem; }
+    main::after { bottom:10px; left:12px; font-size:.75rem; }
+    .closing { padding:20px 17px 18px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="topline"></div>
+  <h1>Oi, minha princesa!</h1>
+  <p>Fiz essa carta para dizer o quanto você fez meu ano especial e falar um pouco também sobre nós. Infelizmente, você não me respondeu se eu poderia entregá-la pessoalmente, mas resolvi escrever assim mesmo.</p>
+  <p>Bom, o ano tá chegando ao fim, e eu não poderia deixar de dizer o quanto você fez meu ano especial. Afinal, você foi a pessoa mais importante do meu 2026, e seria impossível chegar até aqui sem lembrar de tudo que vivemos nesses últimos nove meses. É engraçado pensar em como tanta coisa aconteceu desde que começamos a nos aproximar e em como você acabou se tornando alguém tão especial para mim. Tenho tanta coisa que gostaria de te dizer, tantas lembranças que guardo com carinho e tantos sentimentos que às vezes nem sei muito bem como explicar. Mas quero tentar, porque acho que você merece saber o quanto foi especial ter você fazendo parte dos meus dias.</p>
+  <h2>Como tudo começou</h2>
+  <p>Às vezes fico pensando em como tudo começou de uma maneira tão aleatória. Eu simplesmente estava no Instagram, vi seu story sobre Harry Potter e resolvi responder. Começamos a conversar, até que você me chamou para jogar vôlei. Lembro que passamos umas três horas jogando e, depois, acabei indo para sua casa, mesmo sem conhecer você e a Lívia direito. E sabe o mais engraçado? Me senti muito à vontade com vocês, mesmo sendo tudo novo pra mim. Tomei banho, usei roupas do seu irmão e ainda saímos para comer. Lembro até hoje de como você estava linda naquele dia e de como eu estava feliz por finalmente te conhecer.</p>
+  <p>Uma das lembranças que mais guardo com carinho foi o nosso primeiro encontro, quando fomos assistir Devoradores de Estrelas. Eu lembro de ficar te admirando durante o filme e pensando no quanto você era linda. Eu tava bem nervoso. Mas, em algum momento, criei coragem para deitar no seu ombro e, logo depois, segurar sua mão. Foi incrível. Depois do filme, como você estava sem internet, te convidei para ir até minha casa. Eu não queria deixar você sozinha por lá. E, em casa, recebi o melhor abraço da minha vida e aconteceu o nosso primeiro beijo. Talvez você nem imagine o quanto aquele momento significou para mim, mas foi ali que percebi que já estava apaixonado por você. Foi meu primeiro beijo de verdade, com alguém que me fez sentir bem, e eu não poderia ter desejado que fosse diferente. Para mim, nosso primeiro beijo foi perfeito, mesmo eu mal sabendo beijar direito, haha.</p>
+  <p>Lembro também da segunda vez que você foi à minha casa. Foi um dia muito especial. Jogamos Hogwarts Legacy, conversamos, ficamos juntos e aproveitamos a companhia um do outro. Nesse mesmo dia, tivemos nossa primeira vez, ou melhor dizendo, a minha primeira vez. E fico muito feliz de ter sido com você. Lembro que você tava com muita atitude e eu fiquei bem nervoso, mas lembro também de como me senti especial com você, o que fez tudo ser perfeito.</p>
+  <p>Gosto de lembrar das vezes em que jogamos Roblox, montamos lego, comemos juntos, assistimos a filmes, conversamos e brincamos. Até daqueles momentos mais tímidos, em que a gente ficava sem saber muito bem o que dizer. Lembro também da vez em que saímos para correr. Aquele dia foi muito legal, principalmente quando ficamos na varanda, apenas eu e você. Aquele dia me marcou, e sempre que escuto "beijo de varanda", lembro de você. E agora também todas as músicas de amor me fazem lembrar de nós.</p>
+  <h2>As coisas que admiro em você</h2>
+  <p>Tem tantas coisas em você que eu admiro e que fazem você ser tão especial. Gosto do seu jeito de falar, dos seus olhos, do seu sorriso, do seu cabelo, que eu acho maravilhoso. Também gosto do seu rostinho lindo, dos seus lábios, do seu nariz, da sua pele macia... Simplesmente cada detalhe seu. Gosto de observar seus gestos, a maneira como você se movimenta, sua postura, como me olha, como me toca e como demonstra carinho. E também quando está brava, que, sinceramente, me assusta um pouco às vezes. Admiro também sua maturidade e a pessoa que você é. Talvez eu não consiga explicar exatamente o motivo de gostar tanto de cada detalhe, mas sei que, quanto mais conheço você, mais coisas encontro para admirar.</p>
+  <h2>O que você significa para mim</h2>
+  <p>Uma coisa que talvez você não saiba é o quanto seus pequenos gestos significam para mim. Uma mensagem sua no meio do dia, um carinho inesperado ou simplesmente ouvir você dizer que me ama já conseguem mudar completamente o meu dia. Lembro de uma vez em que você me desejou boa noite e disse "amo você". Não era a primeira vez que você dizia isso, mas eu realmente precisava ouvir aquelas palavras. De verdade, chorei com essa simples mensagem, porque estava me sentindo mal, e aquilo me fez muito bem. Acho que, no fundo, é porque o carinho vindo de você tem um significado enorme. Eu gosto de me sentir lembrado, de saber que você pensou em mim durante o dia e de perceber que também sou importante para você.</p>
+  <p>E acabei aprendendo várias coisas sobre você. Sei que suas cores favoritas são laranja e preto, que você ama Harry Potter, a Billie. Ama ouvir música, gosta de vinho, gosta de animações engraçadas, filmes de terror e fantasia, e também ama cinema. Sei que gosta de fazer stiff, que tem uma cicatriz no joelho e que tem vontade de ter um Golden e um Shih Tzu. Também sei que seus números favoritos são 22, 10 e 7, que você gosta de Ovomaltine, Prestígio, KitKat, Talento de castanha, Kinder Bueno e Pringles de churrasco. Sei que você calça 35-36 e que tem vontade de ter uma SW4, sei a medida do seu dedo... E, claro, não poderia esquecer que você ama sushi e principalmente tartar de skin. São tantos detalhes que aprendi sobre você. E quero aprender cada vez mais.</p>
+  <p>Eu acho que nunca consegui explicar direito o tamanho do que sinto por você. Estar apaixonado por você é algo novo para mim. Você foi a primeira garota para quem fiz cartas e dei flores, e me faz querer dar o melhor de mim todos os dias. Você também me faz sentir coisas que eu basicamente nunca senti, como ciúmes. Eu morro de ciúmes de você, sabia? Dizer que amo você nunca pareceu difícil. Você se tornou alguém que ocupa meus pensamentos, que me faz criar expectativas boas para o futuro e que consegue me deixar feliz com coisas tão pequenas. Eu amo você de verdade, amo ter você na minha vida. Queria que soubesse que o que sinto não é passageiro nem algo que digo por dizer. É sincero e significa muito para mim.</p>
+  <p>E, claro, nem tudo foi perfeito. Peço desculpas pelas vezes em que acabei deixando minha ansiedade falar mais alto, pelas vezes em que fiquei muito em cima e que talvez tenham sufocado você. Com o tempo, fui aprendendo a lidar com isso, mesmo que seja difícil às vezes. Ainda tenho minhas inseguranças. Suas mensagens, quando fazem parecer que não quer falar comigo, me deixam ansioso. Os vídeos que você reposta e curte me fazem pensar demais, mesmo que talvez não sejam grandes coisas para você.</p>
+  <p>Já houve um dia em que isso me fez me sentir muito mal de verdade. Foi no dia em que eu estava me sentindo mal comigo mesmo, principalmente com minha aparência, e aí acabou aparecendo, no meio da noite, um republicado seu de um rapaz vestido de Ciclope, e seu comentário era "🙏🏻". Sei que talvez, para você, não fosse nada demais, mas ver aquele rapaz fez eu me comparar com ele. Fez eu acreditar que você desejava alguém assim e me fez pensar que eu não faço seu tipo. Não sou o mais bonito nem o mais forte, então entendo se eu não fizer seu tipo. Prometo tentar melhorar isso. Quero deixar de me sentir mal com essas pequenas coisas que devem ser bobas para você. Quis dar um exemplo de como acabo me sentindo às vezes e crio mil cenários na minha cabeça com uma pequena informação. Acho que minha ansiedade é meu maior defeito. Vou tentar mudar isso por mim e por nós, porque não quero afetar nossa relação por causa disso.</p>
+  <h2>O que espero viver ao seu lado</h2>
+  <p>Agora quero dizer algumas coisas sobre o nosso relacionamento, meu bem. Eu de verdade quero ser mais presente na sua vida. Quero conhecer seus amigos, ser chamado para almoçar, ir a um balneário, a uma festa. Quero que me inclua mais nos seus planos. Claro, sei que ainda sou meio que um segredo, sei que gosta do seu tempo sozinha e não quero tirar sua liberdade ou coisa assim. Só quero sentir que você também faça questão da minha presença. Quero que você também faça planos para nós. Amo quando você me chama para sair, isso me faz sentir bem e demonstra que você se importa. Então, uma das coisas que eu mais desejo para 2027 é que eu e você fiquemos ainda mais próximos. Sei que a mudança não vai acontecer de uma hora para outra, mas queria já dizer um pouco do que penso.</p>
+  <p>Quando penso no futuro, é impossível não imaginar você fazendo parte dele. Tenho muita vontade de finalmente poder te chamar de minha namorada, viver nosso relacionamento sem tantas incertezas e aproveitar tudo o que ainda temos para descobrir juntos. Você é a pessoa com quem quero dançar e beijar na chuva, fazer o café da manhã, assistir a vários e vários filmes, rir, chorar e me apaixonar várias e várias vezes. Quero conhecer lugares novos com você, viajar, jogar, sair para comer e colecionar lembranças. Quero crescer e construir minha vida com você ao meu lado. Ainda tenho muito medo de você não desejar o mesmo, mas tento evitar pensar nisso.</p>
+  <p>Eu não sei exatamente o que o futuro reserva para nós, mas sei que gostaria muito de continuar vivendo a vida com você. Quero estar presente nos seus dias bons e ruins, comemorar suas conquistas, apoiar seus sonhos e encontrar cada vez mais motivos para te fazer feliz. Quero que você nunca precise duvidar do quanto é amada quando estiver ao meu lado. Não espero que tudo seja perfeito, porque sei que relacionamentos também têm dificuldades, mas quero que a gente tenha vontade de superar cada uma delas juntos. Acima de tudo, quero que essa seja uma escolha nossa. Não quero que fique comigo sem gostar de mim, isso faria bastante mal a nós dois. E eu espero ansioso pelo dia em que você vai dizer que está pronta.</p>
+  <p>Entre todos os caminhos que a vida poderia ter me dado, o melhor foi aquele que me levou até você. E, se eu pudesse escolher novamente, ainda gostaria de encontrar você, conhecer você e viver tudo isso outra vez. Não sei como será nosso próximo ano, nem tudo o que vamos enfrentar. Quero continuar te conhecendo, te amando, cuidando de você e construindo lembranças que um dia vamos olhar para trás e recordar com amor e carinho.</p>
+  <p>Enfim, meu amor, me desculpa pelo tamanho do texto. Quero que você saiba que sou muito grato por ter conhecido você e por tudo o que vivemos nesses últimos nove meses. Mesmo com nossas dificuldades, você foi uma parte muito especial do meu ano, e vou guardar com carinho cada lembrança que construímos. Espero que seu 2027 seja incrível, cheio de conquistas, felicidade, saúde e momentos que façam você sorrir. Quero muito estar presente em mais um ano da sua vida, criar novas lembranças e viver tudo aquilo que ainda sonhamos juntos. Obrigado por ter feito parte do meu ano e por ter se tornado alguém tão especial para mim. Eu amo muito você, e espero que esse novo ano seja o começo de coisas ainda mais bonitas para nós. Feliz Ano-Novo, meu amor!</p>
+  <p class="final-love">EU TE AMO MUITO! ❤️</p>
+</main>
+</body>
+</html>
